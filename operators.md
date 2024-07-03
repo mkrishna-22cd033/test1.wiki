@@ -1,0 +1,1 @@
+Arithmetic operators are symbols used to perform mathematical calculations on numerical values. They operate on operands (variables or values) to produce a result. The basic arithmetic operators in most programming languages include addition (+), subtraction (-), multiplication (*), and division (/).
